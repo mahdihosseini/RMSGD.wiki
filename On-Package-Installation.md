@@ -23,7 +23,7 @@ The above command is recommended if you intend on making changes to the reposito
 #### Unpackaged Python ####
 
 ---
-Ensure first that you have the requirements installed per [requirements.txt](requirements.txt)
+Ensure first that you have the requirements installed per [requirements.txt](https://github.com/mahdihosseini/AdaS/blob/master/requirements.txt)
 
 You can run the code by running
 ```console
