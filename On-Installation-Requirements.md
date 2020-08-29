@@ -1,6 +1,6 @@
 This page provides complete software/hardware information on AdaS package installation
 
-Please refer to [requirements.txt](requirements.txt), the following Python packages are required:
+Please refer to [requirements.txt](https://github.com/mahdihosseini/AdaS/blob/master/requirements.txt), the following Python packages are required:
 ```text
 -e .
 future==0.18.2
