@@ -1,0 +1,1 @@
+This page provides complete information on AdaS package installation
